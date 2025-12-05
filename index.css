@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#canvas{
+    background-color: rgb(255, 255, 255);
+    display: block;
+    overflow: hidden;
+}
+#gameOverScreen {
+  z-index: 999;
+  background-color: rgb(27, 26, 26);
+  padding: 40px;
+  font-size: 2rem;
+  box-shadow: 5px 5px 5px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  position: fixed;
+  color: white;
+  top: 50%;
+  left: 50%;
+  min-width: 50vw;
+  min-height: 50vh;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+#restartBtn {
+  font-size: 1.3rem;
+  padding: 10px 30px;
+  cursor: pointer;
+}
